@@ -1,0 +1,41 @@
+{
+  "legalName": { "label": "Registered firm name", "value": "DivineLight Financials", "confirmed": false },
+  "firmType": { "label": "Type of firm (proprietorship, LLP, company)", "value": "a financial services firm based in India", "confirmed": false },
+  "phone": { "label": "Phone number", "value": "+91 00000 00000", "confirmed": false },
+  "email": { "label": "Office email (also switches on the contact form)", "value": "hello@divinelight.example", "confirmed": false },
+  "address": { "label": "Office address", "value": "Door No. 00, Sample Street, Sample Area, City – 000000", "confirmed": false },
+  "hours": { "label": "Office hours", "value": "Monday to Saturday, 10 am to 6 pm", "confirmed": false },
+  "regType": { "label": "Registration type (AMFI distributor, SEBI adviser, other)", "value": "AMFI-registered Mutual Fund Distributor", "confirmed": false },
+  "regNo": { "label": "Registration number", "value": "ARN-000000", "confirmed": false },
+  "certificate": { "label": "Certificates held", "value": "NISM certificate name and number", "confirmed": false },
+  "vision": { "label": "Vision statement", "value": "A home where money is understood, talked about openly and put to good use, for every family we meet.", "confirmed": false },
+  "mission": { "label": "Mission statement", "value": "To show each family where they stand today, agree on what matters most, and walk with them until it is done.", "confirmed": false },
+  "author": { "label": "Blog author name", "value": "Author name", "confirmed": false },
+  "blogDate": { "label": "Blog publishing dates", "value": "00 Month 2026", "confirmed": false },
+  "loginUrl": { "label": "Portfolio login link from your portfolio software provider", "value": "Login link to be added", "confirmed": false },
+  "privacyReview": { "label": "Privacy policy, checked by you or your legal adviser", "value": "Draft wording, to be checked before launch", "confirmed": false },
+  "stats": { "label": "Company numbers on the home page", "confirmed": false, "value": [
+    ["₹00 Cr", "Assets looked after"], ["000", "Families served"], ["₹00 L", "Monthly SIP book"], ["00", "Years of experience"] ] },
+  "services": { "label": "Services offered and their wording", "confirmed": false, "value": [
+    ["Mutual fund investing", "Monthly SIPs and one-time investments, chosen to suit your goal and the time you have."],
+    ["Goal planning", "A clear target amount and a monthly figure for education, a wedding, a home or retirement."],
+    ["Budget and cash flow", "A monthly look at what comes in, what goes out and what is free to invest."],
+    ["Insurance review", "A check of your life and health cover against what your family would need."],
+    ["Tax planning", "A comparison of the old and new tax regimes before the year ends, not after."],
+    ["Loan guidance", "An order for clearing costly loans, so more of your income stays with you."] ] },
+  "team": { "label": "Team names, roles and photos", "confirmed": false, "value": [
+    ["Name One", "Founder"], ["Name Two", "Client relationships"], ["Name Three", "Operations"] ] },
+  "testimonials": { "label": "Client reviews (use real ones, with permission)", "confirmed": false, "value": [
+    ["Sample review. Replace with a real client's words, used with their written permission.", "Client name", "Occupation, city"],
+    ["Sample review. A short comment about how a budget or plan helped works well here.", "Client name", "Occupation, city"],
+    ["Sample review. Two or three sentences are enough.", "Client name", "Occupation, city"] ] },
+  "social": { "label": "Social media links (label and web address)", "confirmed": false, "value": [ ["Facebook", ""], ["Instagram", ""], ["YouTube", ""] ] },
+  "ticker": { "label": "Market figures strip (needs a data provider)", "confirmed": false, "value": [ ["SENSEX", "00,000.00"], ["NIFTY 50", "00,000.00"], ["GOLD", "00,000"], ["SILVER", "00,000"], ["USD / INR", "00.00"] ] },
+  "funds": { "label": "Fund names and returns (needs a data provider)", "confirmed": false, "value": [
+    ["Sample Large Cap Fund", "Equity", 9, 11, 12], ["Sample Flexi Cap Fund", "Equity", 10, 13, 13.5], ["Sample Mid Cap Fund", "Equity", 7, 15, 15.5],
+    ["Sample Balanced Fund", "Hybrid", 8, 10, 10.5], ["Sample Short Term Debt Fund", "Debt", 7, 6.5, 6], ["Sample Liquid Fund", "Debt", 6.5, 6, 5.5] ] },
+  "commission": { "label": "Commission rates received from fund companies", "confirmed": false, "value": [
+    ["Equity funds", "0.00% to 0.00%", "0.00% to 0.00%"], ["Hybrid funds", "0.00% to 0.00%", "0.00% to 0.00%"], ["Debt funds", "0.00% to 0.00%", "0.00% to 0.00%"], ["Index funds", "0.00% to 0.00%", "0.00% to 0.00%"] ] },
+  "guide": { "label": "Healthy / keep-an-eye limits on the Finance Health page", "confirmed": false, "value": {
+    "surplus": [10, 0], "saving": [20, 10], "emi": [30, 40], "leisure": [20, 30], "emergency": [6, 3], "cover": [10, 5] } }
+}
